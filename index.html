@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+	<!-- ADDONS -->
+    <link rel="stylesheet" href="packages/bootstrap-v4.6/css/bootstrap.min.css">
+	<link rel="stylesheet" href="packages/lightbox2-2.11.3/dist/css/lightbox.css">
+
+	<link rel="stylesheet" href="stylesheet.css">
+
+	<title>Mi portfolio - Víctor Gómez</title>
+
+</head>
+<header>
+	<a id="logo" href="index.html">
+		<img src="icons/logo letras (blanco).png" alt="Logo">
+	</a>
+	<ul>
+		<li><a href="index.html">Home</a></li>			
+		<li><a href="#seccion-galeria">Galería</a></li>
+		<li><a href="#seccion-trabajos">Trabajos</a></li>
+		<li><a href="#seccion-sobre_mi">Sobre mí</a></li>
+	</ul>
+	<div id="buscar">
+		<form action="">
+			<input type="text" name="buscar-input" placeholder="Buscar...">				
+		</form>
+		<button id="boton_buscar">
+			<img src="icons/search.svg" alt="search_icon">
+		</button>
+	</div>
+</header>
+<body>
+	<!-- Banner -->
+	<section id="seccion-banner">
+		<h1 class="letra-chula">Portfolio</h1>
+		<p>Víctor Gómez</p>
+	</section>	
+	<!-- Galeria -->
+	<section id="seccion-galeria">
+		<h1 class="titulo">Galeria</h1>
+		<div class="galeria">
+			<div class="fila1">
+				<a data-lightbox="xyz" href="images/galeria_1.png"></a>
+				<a data-lightbox="xyz" href="images/galeria_2.png"></a>
+				<a data-lightbox="xyz" href="images/galeria_3.png"></a>
+				<a data-lightbox="xyz" href="images/galeria_4.png"></a>
+			</div>
+			<div class="fila2">
+				<a data-lightbox="xyz" href="images/galeria_5.jpg"></a>
+				<a data-lightbox="xyz" href="images/galeria_6.png"></a>
+				<a data-lightbox="xyz" href="images/galeria_7.jpg"></a>
+				<a data-lightbox="xyz" href="images/galeria_8.jpg"></a>
+			</div>
+		</div>
+	</section>
+	<!-- Trabajos (Carousel) -->
+	<section id="seccion-trabajos">
+		<div class="bloque-texto">
+			<h1 class="titulo">Trabajos</h1>
+			<p>Proyectos míos en los que he estado trabajando durante varios años. No son exclusivamente de desarrollo. También son mods de videojuegos.</p>
+		</div>		
+		<div id="carouselTrabajos" class="carousel slide" data-bs-ride="carousel">
+			<div class="carousel-indicators">
+				<button type="button" data-bs-target="#carouselTrabajos" data-bs-slide-to="0" aria-current="true" aria-label="Slide 1" class="active"></button>
+				<button type="button" data-bs-target="#carouselTrabajos" data-bs-slide-to="1" aria-label="Slide 2"></button>
+				<button type="button" data-bs-target="#carouselTrabajos" data-bs-slide-to="2" aria-label="Slide 3"></button>
+				<button type="button" data-bs-target="#carouselTrabajos" data-bs-slide-to="3" aria-label="Slide 4"></button>
+				<button type="button" data-bs-target="#carouselTrabajos" data-bs-slide-to="4" aria-label="Slide 5"></button>
+		  	</div>
+			<div class="carousel-inner">
+				<div class="carousel-item active" data-bs-interval="4000">
+					<div class="carousel-caption">
+						<h5>Prototipos de Unity</h5>
+						<p>Proyectos de Unity centrados en controladores de personaje.</p>
+					</div>
+				</div>
+				<div class="carousel-item" data-bs-interval="4000">
+					<div class="carousel-caption">
+						<h5>Animación 3D</h5>
+						<p>Trabajos de modelado 3D y animación.</p>
+					</div>
+				</div>
+				<div class="carousel-item" data-bs-interval="4000">
+					<div class="carousel-caption">
+						<h5>Mi arte 2D</h5>
+						<p>Pixelart y dibujo digital.</p>
+					</div>
+				</div>
+				<div class="carousel-item" data-bs-interval="4000">
+					<div class="carousel-caption">
+						<h5>Mods</h5>
+						<p>Mods de GTA San Andreas, Minecraft y Asassin's Creed</p>
+					</div>
+				</div>
+				<div class="carousel-item" data-bs-interval="4000">
+					<div class="carousel-caption">
+						<h5>Vídeos y montajes</h5>
+						<p>Mi canal de YouTube tiene muchos vídeos.</p>
+					</div>
+				</div>
+			</div>
+			<button class="carousel-control-prev" type="button" data-bs-target="#carouselTrabajos" data-bs-slide="prev">
+				<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+				<span class="visually-hidden">Previous</span>
+			</button>
+			<button class="carousel-control-next" type="button" data-bs-target="#carouselTrabajos" data-bs-slide="next">
+				<span class="carousel-control-next-icon" aria-hidden="true"></span>
+				<span class="visually-hidden">Next</span>
+			</button>
+		</div>
+	</section>
+	<!-- Skills -->
+	<section id="seccion-skills">
+		<div id="skills-texto">
+			<h1 class="titulo">Habilidad</h1>
+			<p>Lo que mejor se me da es la programación en Unity con C#. También bastante el modelado y la animación 3D. Por otra parte tengo habilidad en lo creativo; hago pixelart y dibujo/pintura digital, aunque considero lo técnico mi mejor parte.<br><br>He manejado mogollón de programas y aplicaciones relacionadas con el desarrollo multimedia. Ya que además del desarrollo de videojuegos me gusta el modding.</p>
+		</div>
+		<div id="skills-barras">
+			<p>Programación</p>
+			<div class="progress">
+				<div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+			</div>
+			<p>Animación</p>
+			<div class="progress">
+				<div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+			</div>
+			<p>Edición multimedia</p>
+			<div class="progress">
+				<div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+			</div>
+			<p>Trabajo en equipo</p>
+			<div class="progress">
+				<p></p>
+				<div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+			</div>
+			<p>Inglés</p>
+			<div class="progress">
+				<div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+			</div>
+		</div>
+	</section>
+	<!-- Sobre mi -->
+	<section id="seccion-sobre_mi">
+		<h1 class="titulo">Sobre mi</h1>
+		<div class="sobre_mi-contenido">
+			<div>
+				<h1>Víctor Gómez</h1>
+				<p>Soy un joven de Sevilla (España) que empezó haciendo mods de videojuegos. Luego quise dedicarme al desarrollo de videojuegos independiente. Ahora estoy estudiando un curso de Animación 3D para mejorar mi CV y trabajar.</p>
+			</div>
+			<div>
+			</div>
+			<div>
+				<ul>
+					<li>
+						<img class="icono-red" src="icons/discord-svgrepo-com.svg" alt="discord">
+						<p><b>WiTiJi</b> - witiji</p>
+					</li>
+					<li>
+						<img class="icono-red" src="icons/youtube-filled-svgrepo-com.svg" alt="youtube">
+						<p><b>VirtualFreeBird</b> - @witiji</p>
+					</li>
+					<li>
+						<img class="icono-red" src="icons/github-svgrepo-com.svg" alt="github">
+						<p><b>Nomad.</b> - WiTiJi</p>				
+					</li>
+					<li>
+						<img class="icono-red" src="icons/moddb_logo.png" alt="moddb">
+						<p><b>Víctor</b> - WiTiJi</p>				
+					</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+	<!-- Footer -->
+	<footer>
+		<div id="footer-contenido">
+			<ul>
+				<li><b>Galeria</b></li>
+				<li><a href="index.html">----</a></li>
+				<li><a href="index.html">----</a></li>
+				<li><a href="index.html">----</a></li>
+			</ul>
+			<ul>
+				<li><b>Trabajos</b></li>
+				<li><a href="index.html">----</a></li>
+				<li><a href="index.html">----</a></li>
+				<li><a href="index.html">----</a></li>
+			</ul>
+			<ul>
+				<li><b>Skills</b></li>
+				<li><a href="index.html">----</a></li>
+				<li><a href="index.html">----</a></li>
+				<li><a href="index.html">----</a></li>
+			</ul>
+			<ul>
+				<li><b>Redes</b></li>
+				<li><a href="index.html">Discord</a></li>
+				<li><a href="index.html">YouTube</a></li>
+				<li><a href="index.html">GitHub</a></li>
+				<li><a href="index.html">ModDB</a></li>
+			</ul>
+		</div>
+		<div>
+			<div class="capa-color"></div>
+			<img src="icons/logo letras (blanco).png" alt="logo">
+		</div>
+	</footer>
+	<!-- ADDONS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+	<script src="https://code.jquery.com/jquery-4.1.0.min.js"></script>
+    <script src="packages/lightbox2-2.11.3/dist/js/lightbox.js">new Imagelightbox(document.querySelectorAll('a[data-imagelightbox="xyz"]'));</script>
+</body>
+</html>

@@ -1,0 +1,483 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+@font-face {
+    font-family: "Pocky Block";
+    src: url("fonts/Pocky Block.ttf");
+}
+section{
+    min-height: 400px;
+}
+.titulo{
+    font-family: "Pocky Block";
+    font-size: 50px;
+}
+
+/* --------------------------------- HEADER ---------------------------- */
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+/* ---------------- Logo --------------- */
+#logo{
+    display: block;
+    height: 60px;
+    margin-left: 5vw;
+}
+#logo img{
+    display: block;
+    height: 60px;
+}
+/* ---------------- Navegacion --------------- */
+header a{
+    text-decoration: none;
+    color: white;
+    line-height: 60px;
+}
+header a:hover{
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+header ul{
+    display: flex;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+    width:fit-content;
+}
+header ul li:hover{
+    background-color: #222222;
+}
+header li a{
+    display: block;
+    height: 60px;
+    padding: 0 10px;
+}
+#navegacion{
+    position: absolute;
+    height: inherit;
+    width: 100vw;
+}
+/* ---------------- Buscar --------------- */
+#buscar{
+    height: inherit;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-right: 5vw;
+}
+#buscar form input{
+    background-color: rgba(0,0,0,0);
+    color: white;
+    border-style: solid;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+#buscar form input:focus{
+    background-color: grey;
+    color: black;
+    outline: none;
+}
+#boton_buscar{
+    z-index: 1;
+    background-color: black;
+    color: white;
+    border-style: none;
+    border-radius: 20px;
+    position: absolute;
+    right: 3px;
+    height: 34px;
+    width: 34px;
+
+    display: block;
+    align-content: center;
+}
+#boton_buscar:hover{
+    background-color: #222222;;
+}
+#boton_buscar img{
+    padding: 5px;
+}
+
+/* --------------------------------- Banner ---------------------------- */
+#seccion-banner{
+    background-color: #6B1C1C;
+    background-image: url("images/fondo_espiral.jpg");
+    background-position: center -200px;
+    background-size: 1920px auto;
+
+    color: white;
+    align-content: center;
+
+    height: 500px;
+    padding-left: 10%;
+}
+#seccion-banner h1{
+    font-family: "Pocky Block";
+    font-size: 100px;
+    line-height: 100px;
+    margin: 0;
+}
+#seccion-banner p{
+    font-size: 30px;
+}
+/* --------------------------------- Trabajos ---------------------------- */
+#seccion-trabajos{
+    background-color: #E0E0E0;
+
+    height: auto;
+    display: flex;
+    align-items: center;
+    padding: 5%;
+}
+#seccion-trabajos .bloque-texto{
+    height: 100%;
+    width: 20%;
+    margin: 50px;
+    text-align: center;
+}
+#carouselTrabajos{
+    width: 60%;
+    background-color: grey;
+    border-radius: 15px;
+}
+.carousel-inner{
+    height: 100%;
+    border-radius: 15px;
+}
+.carousel-item{
+    overflow: hidden;
+    background-size: cover;
+    background-position: center center;
+    width: inherit;
+    height: 450px;
+}
+.carousel-inner .carousel-item:nth-child(1){
+    background-image: url(images/trabajos_carousel_1.png);
+    background-color: #9D47B3;
+}
+.carousel-inner .carousel-item:nth-child(2){
+    background-image: url(images/trabajos_carousel_2.jpg);
+    background-color: #099687;
+}
+.carousel-inner .carousel-item:nth-child(4){
+    background-image: url(images/trabajos_carousel_3.jpg);
+    background-color: #B5BE2D;
+}
+.carousel-inner .carousel-item:nth-child(3){
+    background-image: url(images/trabajos_carousel_4.png);
+    background-color: #099687;
+}
+.carousel-inner .carousel-item:nth-child(5){
+    background-image: url(images/trabajos_carousel_5.png);
+    background-color: #3269cf;
+}
+/* --------------------------------- Galeria ---------------------------- */
+#seccion-galeria{
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 100px 7%;
+}
+
+.galeria{
+    display: flex;
+    overflow-x: scroll;
+    flex-flow: column;
+    align-content: left;
+    padding: 50px 0;
+}
+.galeria .fila1{
+    flex-flow: row;
+    display: flex;
+    justify-content: left;
+    gap: 10px;
+}
+.galeria .fila2{
+    margin-top: 10px;
+    flex-flow: row;
+    display: flex;
+    justify-content: left;
+    gap: 10px;
+}
+.galeria a{
+    min-height: 220px;
+    flex: 0.5;
+    background-size: cover;
+    background-position: center center;
+    border-radius: 5px;
+}
+.galeria a:hover{
+    outline-color:#00AE7F;
+    outline-width: 2px;
+    outline-style: solid;
+}
+
+.galeria .fila1 a:nth-child(1){background-image: url("images/galeria_1.png");}
+.galeria .fila1 a:nth-child(2){background-image: url("images/galeria_2.png");}
+.galeria .fila1 a:nth-child(3){background-image: url("images/galeria_3.png");}
+.galeria .fila1 a:nth-child(4){background-image: url("images/galeria_4.png");}
+.galeria .fila2 a:nth-child(1){background-image: url("images/galeria_5.jpg");}
+.galeria .fila2 a:nth-child(2){background-image: url("images/galeria_6.png");}
+.galeria .fila2 a:nth-child(3){background-image: url("images/galeria_7.jpg");}
+.galeria .fila2 a:nth-child(4){background-image: url("images/galeria_8.jpg");}
+
+/* --------------------------------- Skills ---------------------------- */
+#seccion-skills{
+    background-color: #223344;
+    color: white;
+    display: flex;
+    padding: 5% 15%;
+}
+#seccion-skills h1{
+    text-align: center;
+}
+
+#skills-texto{
+    width: 40%;
+    text-align: center;
+    line-height: 30px;
+}
+#skills-texto p{
+    margin-top: 40px;
+}
+#skills-barras{
+    width: 60%;
+    padding-left: 150px;
+}
+
+.progress{
+    margin-bottom: 20px;
+    border-radius: 15px;
+    background-color: #111;
+}
+.progress-bar{
+    background-color: #00AE7F;
+}
+
+/* --------------------------------- Sobre mi ---------------------------- */
+#seccion-sobre_mi{
+    background-color: #E0E0E0;
+    padding: 5% 10%;
+}
+#seccion-sobre_mi .titulo{
+    text-align: center;
+}
+.sobre_mi-contenido{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+}
+.sobre_mi-contenido div:nth-child(1){
+    width: 30%;
+    text-align: right;
+}
+.sobre_mi-contenido div:nth-child(2){
+    background-color: grey;
+    background-image: url(images/foto_de_perfil.jpg);
+    background-size: 350px auto;
+    background-position:  -30px -80px;
+    width: 300px;
+    height: 300px;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+.sobre_mi-contenido div:nth-child(3){
+    width: 30%;
+}
+.sobre_mi-contenido div:nth-child(3) p{
+    margin-left: 10px;
+}
+#seccion-sobre_mi ul{
+    display: block;
+    list-style: none;
+}
+#seccion-sobre_mi li{
+    display: flex;
+    line-height: 50px;
+}
+#seccion-sobre_mi li:nth-child(4) img{
+    padding: 5px;
+}
+.icono-red{
+    height: 60px;
+    width: auto;
+}
+
+/* --------------------------------- Footer ---------------------------- */
+footer{
+    min-height: 400px;
+    background-color: #222222;
+    color: grey;
+    display: flex;
+    flex-flow: column;
+    align-content: space-between;
+    padding: 5% 20% 50px 20%;
+}
+#footer-contenido{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+footer ul{
+    text-align: center;
+    list-style: none;
+}
+footer ul:nth-child(1){
+    padding: 0;
+}
+footer ul li:nth-child(1){
+    margin-bottom: 20px;
+}
+footer a{
+    color: grey;
+    text-decoration: none;
+}
+footer a:hover{
+    color:#099687;
+}
+footer div:nth-child(2){
+    margin: auto auto 0 auto;
+}
+footer img{
+    display: block;
+    width: 60px;
+    position: relative;
+}
+.capa-color{
+    background-color: rgba(88, 88, 88, 0.2);
+    z-index: 1;
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    mix-blend-mode: darken;
+}
+.capa-color:hover{
+    background-color: rgba(114, 299, 145, 0.6);
+}
+
+@media (max-width: 768px)
+{
+    header{
+        padding: 0 2%;
+    }
+    header ul a{
+        padding: 0 5px;
+    }
+    #buscar{
+        width: 60px;
+        height: 60px;
+    }
+    #seccion-banner h1{
+        font-size: 64px;
+    }
+    #buscar form input{
+        visibility: hidden;
+        width: 0vw;
+    }
+    #boton_buscar{
+        background-color: grey;
+        background-color: black;
+        outline: solid 2px grey;
+    }
+
+    .galeria a{
+        flex: 1;
+        min-width: 320px;
+    }
+
+    #seccion-trabajos{
+        display: flex;
+        flex-flow: column;
+        height: auto;
+        justify-content: center;
+        gap: 50px;
+        padding: 100px;
+    }
+    #seccion-trabajos .bloque-texto{
+        float: top;
+        text-align: center;
+        width: 60vw;
+        padding: 0;
+        margin: 0;
+    }
+    #carouselTrabajos{
+        width: 100vw;
+        margin: 10px;
+    }
+
+    .escondido{
+        visibility: hidden;
+        width: 0vw;
+        height: 0vh;
+    }
+
+    #seccion-skills{
+        flex-flow: column;
+        padding: 100px 7%;
+    }
+    #skills-texto{
+        width: auto;
+    }
+    #skills-barras{
+        width: auto;
+        padding: 0;
+    }
+
+    .sobre_mi-contenido{
+        flex-flow: column;
+    }
+    #seccion-sobre_mi div{
+        margin: 0 auto;
+    }
+    .sobre_mi-contenido div:nth-child(1){
+        width: auto;
+    }
+    .sobre_mi-contenido div:nth-child(3){
+        width: auto;
+    }
+    #seccion-sobre_mi ul{
+        display: flex;
+        flex-flow: row;
+        padding: 0;
+    }
+    .sobre_mi-contenido li p{
+        font-size: 0;
+    }
+}
+
+@media (max-width: 576px)
+{
+    #seccion-banner{
+        padding-left: 10px;
+    }
+    #buscar{
+        visibility: hidden;
+        width: 0vw;
+        margin: 0;
+    }
+    header ul{
+        visibility: hidden;
+        width: 0vw;
+        margin: 0;
+    }
+    header li{
+        visibility: hidden;
+        width: 0vw;
+        margin: 0;
+    }
+    header{
+        justify-content: center;
+    }
+    #logo{
+        margin: 0;
+    }
+}
+
