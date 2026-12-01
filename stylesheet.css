@@ -25,7 +25,9 @@ header{
     color: white;
     display: flex;
     justify-content: space-between;
-    position: relative;
+    position: fixed;
+    width: 100vw;
+    z-index: 3;    
 }
 /* ---------------- Logo --------------- */
 #logo{
