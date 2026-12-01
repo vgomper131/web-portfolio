@@ -15,6 +15,9 @@ section{
     font-family: "Pocky Block";
     font-size: 50px;
 }
+.active{
+    background-color:#00AE7F;
+}
 
 /* --------------------------------- HEADER ---------------------------- */
 header{
@@ -48,7 +51,7 @@ header a:hover{
 header ul{
     display: flex;
     list-style: none;
-    margin: 0 auto;
+    margin: 0 auto 0 50px;
     padding: 0;
     width:fit-content;
 }
@@ -117,16 +120,18 @@ header li a{
     align-content: center;
 
     height: 500px;
-    padding-left: 10%;
+    padding-right: 10%;
 }
 #seccion-banner h1{
     font-family: "Pocky Block";
     font-size: 100px;
     line-height: 100px;
     margin: 0;
+    text-align: right;
 }
 #seccion-banner p{
     font-size: 30px;
+    text-align: right;
 }
 /* --------------------------------- Trabajos ---------------------------- */
 #seccion-trabajos{
